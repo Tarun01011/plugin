@@ -1,0 +1,7 @@
+name: HeartsAndCraft
+version: '1.0'
+main: me.tarun.hearts.Main
+api-version: '26.3'
+commands:
+  emote:
+    description: Emote menu
